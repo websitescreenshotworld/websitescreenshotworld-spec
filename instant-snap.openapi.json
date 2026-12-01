@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Instant Snap API",
-    "version": "1.5.0",
+    "version": "1.6.0",
     "description": "Capture a web page on demand: an image, a video, a PDF or the page's readable text as markdown, returned in the response, as a download link, or uploaded to your own bucket.",
     "contact": {
       "email": "support@websitescreenshotworld.com"
@@ -1648,6 +1648,8 @@
           "page_http_status",
           "captured_at",
           "final_url",
+          "page_title",
+          "page_description",
           "media_sha256",
           "download_url",
           "expires_at",
@@ -1760,6 +1762,20 @@
           },
           "final_url": {
             "description": "Where the browser ended up, when the page redirected.",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "page_title": {
+            "description": "The page's title, as the browser had it once the page had loaded. Null when the page has none. At most 512 characters.",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "page_description": {
+            "description": "The page's description meta tag, or its `og:description` when it has no other. Null when the page has neither. At most 1024 characters.",
             "type": [
               "string",
               "null"
