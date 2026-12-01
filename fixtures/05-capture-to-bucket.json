@@ -59,6 +59,8 @@
         "page_http_status": 200,
         "captured_at": "2026-09-26T10:30:04.512Z",
         "final_url": null,
+        "page_title": "Example Domain",
+        "page_description": null,
         "media_sha256": "9f2c000000000000000000000000000000000000000000000000000000000000",
         "download_url": null,
         "expires_at": "2026-09-27T10:30:04.512Z",

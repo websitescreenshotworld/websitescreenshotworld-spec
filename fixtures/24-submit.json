@@ -49,6 +49,8 @@
         "page_http_status": null,
         "captured_at": null,
         "final_url": null,
+        "page_title": null,
+        "page_description": null,
         "media_sha256": null,
         "download_url": null,
         "expires_at": null,
